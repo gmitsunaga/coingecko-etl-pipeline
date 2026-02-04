@@ -1,0 +1,9 @@
+.venv/
+.vscode/
+venv/
+.env
+
+data/
+
+test.ipynb
+db_reader.py
